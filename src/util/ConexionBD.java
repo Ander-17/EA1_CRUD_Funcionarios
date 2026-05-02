@@ -24,7 +24,7 @@ public class ConexionBD {
                 return null;
             }
             conexion = DriverManager.getConnection(URL, USER, PASSWORD);
-            System.out.println("¡Conexión segura establecida con éxito usando Variables de Entorno!");    
+            System.out.println("¡Conexión segura establecida con éxito");    
         } catch (SQLException e) {
             System.err.println("Error crítico: No se pudo establecer comunicación con el servidor de datos.");
         }
